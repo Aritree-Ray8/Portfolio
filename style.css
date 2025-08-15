@@ -1,0 +1,18 @@
+#profile-img{
+    border-radius: 50%;
+    border: 5px solid whitesmoke;
+}
+
+#Title{
+    background-image: url(./Tech-img.png);
+}
+
+#Title h1{
+    font-family: caveat;
+    font-size: 100px;
+    color:whitesmoke !important;
+}
+
+#Skills svg{
+    margin-right: 10px;
+}
